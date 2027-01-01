@@ -1,4 +1,4 @@
-import express from 'express';
+import express, { type ErrorRequestHandler } from 'express';
 import cors from 'cors';
 import itemRouter from './modules/item/item.route.js';
 
@@ -16,5 +16,7 @@ app.use('/api/items', itemRouter);
 app.get('/', (req, res) => {
   res.send('Hello, World!');
 });
+
+
 
 export default app;

@@ -1,4 +1,4 @@
-import mongoose, { Schema, type InferSchemaType, type InferSchemaType } from 'mongoose';
+import mongoose, { Schema, type InferSchemaType } from 'mongoose';
 
 const itemSchema = new Schema(
   {
