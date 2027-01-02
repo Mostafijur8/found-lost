@@ -36,10 +36,19 @@ const itemSchema = new Schema(
       required: [true, 'Location is required'],
       trim: true,
     },
+    
     date: {
       type: Date,
+      validate: {
+        validator: function (value: Date) {
+          return value <= new Date();
+        },
+        message: 'Date must be in the past or present',
+      },
       required: [true, 'Date is required'],
     },
+
+
     status: {
       type: String,
       enum: {
